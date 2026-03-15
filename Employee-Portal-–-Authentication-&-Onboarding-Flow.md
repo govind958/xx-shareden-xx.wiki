@@ -1,5 +1,3 @@
-# Employee Portal – Authentication & Onboarding Flow
-
 This document describes the invite-based signup, approval, and login flow for the Employee Portal.
 
 ---
